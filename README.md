@@ -4,7 +4,7 @@ Hi 👋 My name is Aatreya Kapoor
 Senior Software Engineer(Embedded/WLAN), and someone who loves to explore the diverse technologies Software Engineering has to offer, just to build stuff :D
 ------------------------------------
 
-Been a while since I started to code, started with HTML, and progressively gained expertise in the field, first in Fronted Development, and then Backend Development. Next thing I know, I'm working at MediaTek as a Senior Software(Embedded) Engineer, where I get to learn lot's of cool stuff everyday, about C and driver/firmware level programming, while also learning loads about the Network Stack and Wifi Technology. I'm keen to use my skillsets and learn new things as I go.
+Been a while since I started to code, started with HTML when I was 14, and progressively gained expertise in the field, first in Fronted Development, and then Backend Development. Next thing I know, I'm working at MediaTek as a Senior Software(Embedded) Engineer, where I get to learn lot's of cool stuff everyday, about C and driver/firmware level programming, while also learning loads about the Network Stack and Wifi Technology. I'm keen to use my skillsets and learn new things as I go.
 
 * 🌍  I'm based in Shimla, HP, India, though I currently live in Noida, UP.
 * ✉️  You can contact me at [aatreya21@gmail.com](mailto:aatreya21@gmail.com)
